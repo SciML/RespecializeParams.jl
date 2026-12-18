@@ -8,10 +8,10 @@ FunctionWrappersWrappers = "77dc65aa-8811-40c2-897b-53d922fa7daf"
 PrecompileTools = "aea7be01-6a6a-4083-8856-8a6e6704d82a"
 
 [compat]
-FunctionWrappersWrappers = "1"
+FunctionWrappersWrappers = "1.9"
 JET = "0.9, 0.10, 0.11, 0.12"
 NonlinearSolve = "4"
-PrecompileTools = "1.2"
+PrecompileTools = "1.2.1"
 OrdinaryDiffEqTsit5 = "2"
 SafeTestsets = "0.1"
 SciMLBase = "3"
